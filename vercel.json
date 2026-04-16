@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/gemini/:path*",
+      "destination": "https://generativelanguage.googleapis.com/:path*"
+    },
+    {
+      "source": "/yahoo-rss/:path*",
+      "destination": "https://news.yahoo.co.jp/:path*"
+    }
+  ]
+}
